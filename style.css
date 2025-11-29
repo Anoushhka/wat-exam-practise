@@ -1,0 +1,167 @@
+
+        /* Custom styles */
+        body {
+            font-family: Georgia, serif;
+            background-color: #f5f5f5;
+        }
+
+        /* Header Section */
+        .header-section {
+            background-color: #4a6152;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .header-section h1 {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .header-nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 15px;
+        }
+
+        .header-nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        .header-nav a:hover {
+            opacity: 0.8;
+        }
+
+        /* Main Content Section */
+        .content-section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .cards-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .content-card {
+            background: white;
+            padding: 35px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .content-card h2 {
+            font-size: 24px;
+            font-weight: bold;
+            color: #4a6152;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #4a6152;
+        }
+
+        .content-card p {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .content-card img {
+            width: 100%;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+        /* Footer/Subscribe Section */
+        .subscribe-section {
+            background-color: #4a6152;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .subscribe-section h2 {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: white;
+        }
+
+        .subscribe-section p {
+            font-size: 16px;
+            margin-bottom: 25px;
+            color: white;
+        }
+
+        .subscribe-form {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            max-width: 500px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+
+        .subscribe-form input {
+            flex: 1;
+            min-width: 250px;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        .subscribe-form button {
+            padding: 12px 30px;
+            background-color: #7a9580;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .subscribe-form button:hover {
+            background-color: #6a8570;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .cards-container {
+                grid-template-columns: 1fr;
+            }
+
+            .header-nav {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .header-section h1 {
+                font-size: 28px;
+            }
+
+            .content-card h2 {
+                font-size: 20px;
+            }
+
+            .subscribe-form {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .subscribe-form input {
+                min-width: 100%;
+            }
+        }
